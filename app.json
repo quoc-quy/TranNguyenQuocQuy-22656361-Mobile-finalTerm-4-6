@@ -11,8 +11,22 @@
       {
         "origin": "https://n"
       }
-    ]
+    ],
+    "expo-sqlite"
   ],
   "name": "TranNguyenQuocQuy-22656361",
-  "slug": "TranNguyenQuocQuy-22656361"
+  "slug": "TranNguyenQuocQuy-22656361",
+  "extra": {
+    "router": {
+      "origin": "https://n"
+    },
+    "eas": {
+      "projectId": "836c0dc0-b80e-4aba-8a53-1d1666a3a9ad"
+    }
+  },
+  "expo": {
+    "android": {
+      "package": "com.trannguyenquocquy.TranNguyenQuocQuy22656361"
+    }
+  }
 }
